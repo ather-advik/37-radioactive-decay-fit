@@ -12,7 +12,7 @@ From the repository root in PowerShell:
 
 ```powershell
 $env:PYTHONPATH = "src"
-py -m radioactive_decay_fit "{"t1":0,"count1":100,"t2":10,"count2":50}"
+py -m radioactive_decay_fit '{"t1":0,"count1":100,"t2":10,"count2":50}'
 ```
 
 The example is a reference calculation, not a measurement. The public function can also be imported directly from the package shown in `src/`.
